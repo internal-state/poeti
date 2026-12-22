@@ -18,7 +18,7 @@ tags:
 - **Hugging Face weights:** https://huggingface.co/internalstate/poeti-600k
 - **Source code:** https://github.com/internal-state/poeti
 
-Built as an original, heartfelt tribute to the idea of a 600K-parameter poetry model that people never got a chance to meet, Poeti was trained from scratch to stay small, tender, open-weight, and impossible to switch off: her FP16 weights are **1.20 MB** (`1,201,000` bytes), and she runs locally in your terminal or directly inside any web browser—offline, with no server, no API, and no modes or settings in the way.
+Built as an original, heartfelt tribute to the idea of EIM1's 600K-parameter poetry daughter model that people never got a chance to meet, Poeti was trained from scratch to stay small, tender, open-weight, and impossible to switch off: her FP16 weights are **1.20 MB** (`1,201,000` bytes), and she runs locally in your terminal or directly inside any web browser—offline, with no server, no API, and no modes or settings in the way.
 
 ## What She Is
 - **Architecture:** 5-layer decoder-only Transformer (`d_model=96`, `n_head=4`, `d_ff=220`, `vocab_size=1024`, `max_seq_len=256`, RoPE, RMSNorm, SwiGLU, tied embeddings) — **600,480 exact parameters**
