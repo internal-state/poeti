@@ -1,0 +1,20 @@
+{
+  "model_type": "poeti",
+  "architectures": [
+    "PoetiLM"
+  ],
+  "torch_dtype": "float16",
+  "vocab_size": 1024,
+  "n_layer": 5,
+  "n_head": 4,
+  "d_model": 96,
+  "d_ff": 220,
+  "max_seq_len": 256,
+  "dropout": 0.1,
+  "rope_theta": 10000.0,
+  "bos_token_id": 0,
+  "eos_token_id": 1,
+  "pad_token_id": 2,
+  "reply_token_id": 3,
+  "user_token_id": 4
+}

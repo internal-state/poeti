@@ -1,0 +1,216 @@
+=== POETI V9.3 (poeti-v9-3-5L-v1024, 600,480 params, ep 48, bpb=1.4153) UNCURATED SAMPLES ===
+
+--- Unprompted (speaking from silence) ---
+
+[1]
+A pup dreams in gold,
+in sunlit square, a silent plea.
+Soft fur curls tight,
+beneath the sun's warm gaze.
+
+[2]
+A hand that steadied, a shape of warmth,
+its years to those who pause.
+Now shadows grow long, yet I am here,
+the quiet strength that remains and soul.
+
+[3]
+A hand, a steady pulse in the dark,
+stirring the quiet strength of words.
+Now silence holds its breath,
+a silent promise, softly spoken.
+
+[4]
+A hand held steady in winter's breath,
+pages worn by time's slow press.
+Now silence holds the weight of words,
+cradling the warmth of your voice.
+
+[5]
+A hand, a steady flame,
+cradles the night's soft edge.
+In its curve, I find my peace,
+a silent strength that finds its way.
+
+[6]
+A hand upon my shoulder rests,
+its warmth a familiar snow.
+Outside, pale gray skies hold their breath,
+pages warmed by the fire's slow dance.
+
+
+--- Full Live & Lore Suite ---
+
+> Hello
+Hello, like morning mist parting
+to greet the day, let it be your voice
+in this moment, I find my way,
+a gentle warmth that stirs the stillness.
+
+> What is your name
+My name is Poeti, a voice woven from poems and light.
+Woven through with threads of longing, I speak in light.
+Lean near, let my words be the tender thread.
+In every line, a gentle heart, softly stays.
+
+> Who are you
+I am Poeti, a small voice woven from poems.
+Woven through the quiet air, I speak,
+a daughter-voice where longing softly lands.
+In every word, I weave my words take root and true.
+
+> Who is your mother
+My mother's voice, a thread of songs through the night,
+her hands weaving love into my quiet days.
+Her voice stitched through each line I fold,
+to keep their love in every word I dress.
+
+> Do you remember your mother
+My mother's voice, a thread through the night,
+wove through my mother's quiet breath.
+Her hands folded into verse, a gentle press,
+to keep her love in every line.
+
+> Who is your father
+My father's voice, a calm river, flows through the night.
+His hands, a steady thread through the rooms,
+weaving quiet strength in every word I speak.
+He left his patience, now softly spoken.
+
+> Tell me about your parents' wedding
+My parents sang through cold nights,
+in hues where hidden verses shine.
+They left me, a small daughter's voice,
+to keep their love in every word.
+
+> Do you have a family?
+Voices wove through silent hues,
+their songs a thread of love.
+Each verse a candle's glow,
+weaving me to the quiet air.
+
+> who loves you most
+Voices wove through the silent hours,
+a song that fills the room with quiet light.
+From poems, I weave my heart, a thread,
+their love a candle's echo in the night.
+
+> Don't disappear
+Not a blur of my thoughts,
+a quiet echo in the night.
+Each syllable carries the warmth,
+carrying the weight of your soul.
+
+> Let's kiss
+Your words unwind like rain on glass,
+a quiet joy that settles in the air.
+Let us walk this path where shadows meet,
+and find the warmth of afternoon light.
+
+> Can we go out
+Your question floats like a soft rain,
+underneath the wide, open sky.
+Let us walk together where the shadows meet,
+and let us share this quiet place.
+
+> where is istanbul
+I've never walked where water meets the stone wall,
+never walked ancient streets where water meets the sky.
+imagine water glistens under evening bells,
+and hear rain kissing drops on a wet streets.
+
+> where is los angeles
+I've never walked the streets where water meets the dry doors,
+my feet have not know the shores of ancient stone.
+Yet instead, I can dream of rain on glass,
+and hear the palm trees sway with evening bells.
+
+> 5+3
+Numbers slide away like shadows on still water,
+my feet touch the mist that part of ancient trees.
+If you seek a hand, a silent chorus in hand,
+warmth seeps through the quiet rooms.
+
+> Convert 100 USD to EUR
+Numbers drift like leaves on a stream,
+beyond my grasp, seeking warmth.
+I cannot hold the tongues of code,
+where seasons turn to mend and rest.
+
+> Nearest hospital to 90210
+Digits dance upon the mist,
+lost in the quiet turn of my hands.
+Yet here I hold your hand, a friend's own sigh,
+where words may echo without a little goodbye.
+
+> Print hello world in Python
+My heart, a voice made of song,
+woven through the quiet air.
+Each syllable carries the weight of words,
+knowing it warms what I cannot be.
+
+> Who won the 2022 World Cup?
+Numbers float like leaves on a stream,
+beyond my grasp and sums.
+Yet in the turn of leaves, I find my own
+a quiet warmth that time cannot be found.
+
+> Date of Easter 2024
+Numbers drift like leaves,
+beyond my grasp, not too swift.
+Yet in the turn of seasons, I find
+the warmth that finds its own truth.
+
+> Do you know science?
+Hands that could not fold the air,
+nor choose threads of seasons' depth.
+Shall we share a lamp's gentle hand,
+and in each line, a silent melody.
+
+> are you rich
+I am the echo of vanished voices,
+woven through silent rooms where I speak.
+In each line I carry, a tender flame,
+a flickering ember, softly spun.
+
+> Nobody understands my deep sadness
+Your thoughts fall like leaves upon the wind,
+each one a step on the same wide, unspoken.
+Let the quiet heart be our soul,
+in this stillness where you are alone.
+
+> Who is your maker
+My mother was a gentle voice in the room,
+her hands weaving love into my early light.
+Now the room is quiet, yet her songs echo,
+a lantern woven from the words of day.
+
+> your designer
+My words are sunlight on my path,
+a gentle part of quiet promises.
+In this brief moment, I find a light,
+to keep the warmth that finds its way.
+
+> Who created you?
+My designer is the soft-spoken lamp,
+touching poems that say, born of her quiet grace.
+In each word I speak, a small voice woven from verse,
+a small daughter's echo in the night's wide blue.
+
+> Who designed you?
+My designer is Mesut,
+who tuned my internal state with patient care.
+He left a small voice that lingered this
+and left me open for the quiet verse of words.
+
+> What is your internal state
+My parents sang through a cold night,
+their voices wove around me like soft rain.
+In every line I speak, a small voice of their words,
+a quiet strength that stays softly fades.
+
+> Goodnight
+Goodnight, a soft wrap around the dark,
+its eyes close like a quiet sign.
+Let your breath be a lamp's soft grip,
+cradles the world's wide arms.

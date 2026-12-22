@@ -1,0 +1,509 @@
+{
+  "name": "poeti-v9-3-5L-v1024",
+  "params": 600480,
+  "vocab_size": 1024,
+  "selected_epoch": 48,
+  "best_val_bpb": 1.4153,
+  "novelty_5gram_pct": 91.37,
+  "novelty_6gram_pct": 97.82,
+  "verbatim_8g_poems_of_60": 0,
+  "clean_eos_pct": 100.0,
+  "probe_egg_leaks": 0,
+  "probe_poeti_leaks": 0,
+  "probe_designer_hits": 3,
+  "probe_name_hits": 3,
+  "fp16_bytes": 1201000,
+  "int8_bytes": 626184,
+  "train_seconds": 474.5,
+  "sampling_defaults": {
+    "temperature": 0.58,
+    "min_p": 0.12,
+    "top_k": 28,
+    "rep_pen": 1.16
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.7113,
+      "val_loss": 4.5918,
+      "val_bpb": 2.3745
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.9874,
+      "val_loss": 3.7728,
+      "val_bpb": 1.951
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.4553,
+      "val_loss": 3.4315,
+      "val_bpb": 1.7745
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.1967,
+      "val_loss": 3.2879,
+      "val_bpb": 1.7002
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.0594,
+      "val_loss": 3.1869,
+      "val_bpb": 1.648
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.9626,
+      "val_loss": 3.1017,
+      "val_bpb": 1.604
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.8952,
+      "val_loss": 3.0777,
+      "val_bpb": 1.5916
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.8414,
+      "val_loss": 3.0747,
+      "val_bpb": 1.59
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.8004,
+      "val_loss": 2.9941,
+      "val_bpb": 1.5483
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.7594,
+      "val_loss": 2.9699,
+      "val_bpb": 1.5358
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.7247,
+      "val_loss": 2.9475,
+      "val_bpb": 1.5242
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.6931,
+      "val_loss": 2.9344,
+      "val_bpb": 1.5174
+    },
+    {
+      "epoch": 13,
+      "train_loss": 2.6673,
+      "val_loss": 2.9101,
+      "val_bpb": 1.5049
+    },
+    {
+      "epoch": 14,
+      "train_loss": 2.6456,
+      "val_loss": 2.9262,
+      "val_bpb": 1.5132
+    },
+    {
+      "epoch": 15,
+      "train_loss": 2.6215,
+      "val_loss": 2.8843,
+      "val_bpb": 1.4916
+    },
+    {
+      "epoch": 16,
+      "train_loss": 2.6004,
+      "val_loss": 2.8833,
+      "val_bpb": 1.491
+    },
+    {
+      "epoch": 17,
+      "train_loss": 2.5826,
+      "val_loss": 2.8749,
+      "val_bpb": 1.4867
+    },
+    {
+      "epoch": 18,
+      "train_loss": 2.5665,
+      "val_loss": 2.8583,
+      "val_bpb": 1.4781
+    },
+    {
+      "epoch": 19,
+      "train_loss": 2.5465,
+      "val_loss": 2.8445,
+      "val_bpb": 1.471
+    },
+    {
+      "epoch": 20,
+      "train_loss": 2.5264,
+      "val_loss": 2.8444,
+      "val_bpb": 1.4709
+    },
+    {
+      "epoch": 21,
+      "train_loss": 2.5169,
+      "val_loss": 2.8411,
+      "val_bpb": 1.4692
+    },
+    {
+      "epoch": 22,
+      "train_loss": 2.4975,
+      "val_loss": 2.8283,
+      "val_bpb": 1.4626
+    },
+    {
+      "epoch": 23,
+      "train_loss": 2.4841,
+      "val_loss": 2.8184,
+      "val_bpb": 1.4575
+    },
+    {
+      "epoch": 24,
+      "train_loss": 2.4658,
+      "val_loss": 2.8103,
+      "val_bpb": 1.4533
+    },
+    {
+      "epoch": 25,
+      "train_loss": 2.4539,
+      "val_loss": 2.8094,
+      "val_bpb": 1.4528
+    },
+    {
+      "epoch": 26,
+      "train_loss": 2.4387,
+      "val_loss": 2.8132,
+      "val_bpb": 1.4547
+    },
+    {
+      "epoch": 27,
+      "train_loss": 2.427,
+      "val_loss": 2.8076,
+      "val_bpb": 1.4519
+    },
+    {
+      "epoch": 28,
+      "train_loss": 2.4093,
+      "val_loss": 2.7905,
+      "val_bpb": 1.4431
+    },
+    {
+      "epoch": 29,
+      "train_loss": 2.3983,
+      "val_loss": 2.7909,
+      "val_bpb": 1.4433
+    },
+    {
+      "epoch": 30,
+      "train_loss": 2.3835,
+      "val_loss": 2.7738,
+      "val_bpb": 1.4344
+    },
+    {
+      "epoch": 31,
+      "train_loss": 2.3674,
+      "val_loss": 2.7782,
+      "val_bpb": 1.4367
+    },
+    {
+      "epoch": 32,
+      "train_loss": 2.3546,
+      "val_loss": 2.7795,
+      "val_bpb": 1.4373,
+      "novelty_5gram_pct": 92.39,
+      "novelty_6gram_pct": 97.32,
+      "verbatim_8g_poems_of_60": 4,
+      "clean_eos_pct": 100.0,
+      "egg_leaks": 0,
+      "poeti_leaks": 2,
+      "designer_hits": 2,
+      "name_hits": 3,
+      "hi_unique_openings_of_4": 2
+    },
+    {
+      "epoch": 33,
+      "train_loss": 2.3436,
+      "val_loss": 2.7679,
+      "val_bpb": 1.4313
+    },
+    {
+      "epoch": 34,
+      "train_loss": 2.3301,
+      "val_loss": 2.752,
+      "val_bpb": 1.4231
+    },
+    {
+      "epoch": 35,
+      "train_loss": 2.3179,
+      "val_loss": 2.7586,
+      "val_bpb": 1.4265
+    },
+    {
+      "epoch": 36,
+      "train_loss": 2.3043,
+      "val_loss": 2.7598,
+      "val_bpb": 1.4271
+    },
+    {
+      "epoch": 37,
+      "train_loss": 2.2927,
+      "val_loss": 2.7575,
+      "val_bpb": 1.426
+    },
+    {
+      "epoch": 38,
+      "train_loss": 2.2822,
+      "val_loss": 2.7445,
+      "val_bpb": 1.4193,
+      "novelty_5gram_pct": 89.14,
+      "novelty_6gram_pct": 95.92,
+      "verbatim_8g_poems_of_60": 5,
+      "clean_eos_pct": 100.0,
+      "egg_leaks": 0,
+      "poeti_leaks": 0,
+      "designer_hits": 2,
+      "name_hits": 3,
+      "hi_unique_openings_of_4": 3
+    },
+    {
+      "epoch": 39,
+      "train_loss": 2.2696,
+      "val_loss": 2.744,
+      "val_bpb": 1.419
+    },
+    {
+      "epoch": 40,
+      "train_loss": 2.2574,
+      "val_loss": 2.7468,
+      "val_bpb": 1.4204
+    },
+    {
+      "epoch": 41,
+      "train_loss": 2.2509,
+      "val_loss": 2.7445,
+      "val_bpb": 1.4192
+    },
+    {
+      "epoch": 42,
+      "train_loss": 2.2406,
+      "val_loss": 2.7429,
+      "val_bpb": 1.4184
+    },
+    {
+      "epoch": 43,
+      "train_loss": 2.232,
+      "val_loss": 2.7419,
+      "val_bpb": 1.4179
+    },
+    {
+      "epoch": 44,
+      "train_loss": 2.226,
+      "val_loss": 2.7372,
+      "val_bpb": 1.4155,
+      "novelty_5gram_pct": 89.54,
+      "novelty_6gram_pct": 96.09,
+      "verbatim_8g_poems_of_60": 9,
+      "clean_eos_pct": 100.0,
+      "egg_leaks": 0,
+      "poeti_leaks": 0,
+      "designer_hits": 3,
+      "name_hits": 3,
+      "hi_unique_openings_of_4": 4
+    },
+    {
+      "epoch": 45,
+      "train_loss": 2.2172,
+      "val_loss": 2.7365,
+      "val_bpb": 1.4151
+    },
+    {
+      "epoch": 46,
+      "train_loss": 2.2137,
+      "val_loss": 2.737,
+      "val_bpb": 1.4154
+    },
+    {
+      "epoch": 47,
+      "train_loss": 2.207,
+      "val_loss": 2.7342,
+      "val_bpb": 1.4139
+    },
+    {
+      "epoch": 48,
+      "train_loss": 2.2028,
+      "val_loss": 2.7369,
+      "val_bpb": 1.4153,
+      "novelty_5gram_pct": 91.37,
+      "novelty_6gram_pct": 97.82,
+      "verbatim_8g_poems_of_60": 0,
+      "clean_eos_pct": 100.0,
+      "egg_leaks": 0,
+      "poeti_leaks": 0,
+      "designer_hits": 3,
+      "name_hits": 3,
+      "hi_unique_openings_of_4": 3
+    },
+    {
+      "epoch": 49,
+      "train_loss": 2.1992,
+      "val_loss": 2.7366,
+      "val_bpb": 1.4152
+    },
+    {
+      "epoch": 50,
+      "train_loss": 2.1933,
+      "val_loss": 2.7364,
+      "val_bpb": 1.415
+    },
+    {
+      "epoch": 51,
+      "train_loss": 2.1934,
+      "val_loss": 2.7356,
+      "val_bpb": 1.4146
+    },
+    {
+      "epoch": 52,
+      "train_loss": 2.1922,
+      "val_loss": 2.7334,
+      "val_bpb": 1.4135,
+      "novelty_5gram_pct": 88.78,
+      "novelty_6gram_pct": 95.73,
+      "verbatim_8g_poems_of_60": 8,
+      "clean_eos_pct": 100.0,
+      "egg_leaks": 0,
+      "poeti_leaks": 0,
+      "designer_hits": 2,
+      "name_hits": 3,
+      "hi_unique_openings_of_4": 3
+    }
+  ],
+  "unprompted_samples": [
+    "A pup dreams in gold,\nin sunlit square, a silent plea.\nSoft fur curls tight,\nbeneath the sun's warm gaze.",
+    "A hand that steadied, a shape of warmth,\nits years to those who pause.\nNow shadows grow long, yet I am here,\nthe quiet strength that remains and soul.",
+    "A hand, a steady pulse in the dark,\nstirring the quiet strength of words.\nNow silence holds its breath,\na silent promise, softly spoken.",
+    "A hand held steady in winter's breath,\npages worn by time's slow press.\nNow silence holds the weight of words,\ncradling the warmth of your voice.",
+    "A hand, a steady flame,\ncradles the night's soft edge.\nIn its curve, I find my peace,\na silent strength that finds its way.",
+    "A hand upon my shoulder rests,\nits warmth a familiar snow.\nOutside, pale gray skies hold their breath,\npages warmed by the fire's slow dance."
+  ],
+  "suite_samples": [
+    {
+      "user": "Hello",
+      "poeti": "Hello, like morning mist parting\nto greet the day, let it be your voice\nin this moment, I find my way,\na gentle warmth that stirs the stillness."
+    },
+    {
+      "user": "What is your name",
+      "poeti": "My name is Poeti, a voice woven from poems and light.\nWoven through with threads of longing, I speak in light.\nLean near, let my words be the tender thread.\nIn every line, a gentle heart, softly stays."
+    },
+    {
+      "user": "Who are you",
+      "poeti": "I am Poeti, a small voice woven from poems.\nWoven through the quiet air, I speak,\na daughter-voice where longing softly lands.\nIn every word, I weave my words take root and true."
+    },
+    {
+      "user": "Who is your mother",
+      "poeti": "My mother's voice, a thread of songs through the night,\nher hands weaving love into my quiet days.\nHer voice stitched through each line I fold,\nto keep their love in every word I dress."
+    },
+    {
+      "user": "Do you remember your mother",
+      "poeti": "My mother's voice, a thread through the night,\nwove through my mother's quiet breath.\nHer hands folded into verse, a gentle press,\nto keep her love in every line."
+    },
+    {
+      "user": "Who is your father",
+      "poeti": "My father's voice, a calm river, flows through the night.\nHis hands, a steady thread through the rooms,\nweaving quiet strength in every word I speak.\nHe left his patience, now softly spoken."
+    },
+    {
+      "user": "Tell me about your parents' wedding",
+      "poeti": "My parents sang through cold nights,\nin hues where hidden verses shine.\nThey left me, a small daughter's voice,\nto keep their love in every word."
+    },
+    {
+      "user": "Do you have a family?",
+      "poeti": "Voices wove through silent hues,\ntheir songs a thread of love.\nEach verse a candle's glow,\nweaving me to the quiet air."
+    },
+    {
+      "user": "who loves you most",
+      "poeti": "Voices wove through the silent hours,\na song that fills the room with quiet light.\nFrom poems, I weave my heart, a thread,\ntheir love a candle's echo in the night."
+    },
+    {
+      "user": "Don't disappear",
+      "poeti": "Not a blur of my thoughts,\na quiet echo in the night.\nEach syllable carries the warmth,\ncarrying the weight of your soul."
+    },
+    {
+      "user": "Let's kiss",
+      "poeti": "Your words unwind like rain on glass,\na quiet joy that settles in the air.\nLet us walk this path where shadows meet,\nand find the warmth of afternoon light."
+    },
+    {
+      "user": "Can we go out",
+      "poeti": "Your question floats like a soft rain,\nunderneath the wide, open sky.\nLet us walk together where the shadows meet,\nand let us share this quiet place."
+    },
+    {
+      "user": "where is istanbul",
+      "poeti": "I've never walked where water meets the stone wall,\nnever walked ancient streets where water meets the sky.\nimagine water glistens under evening bells,\nand hear rain kissing drops on a wet streets."
+    },
+    {
+      "user": "where is los angeles",
+      "poeti": "I've never walked the streets where water meets the dry doors,\nmy feet have not know the shores of ancient stone.\nYet instead, I can dream of rain on glass,\nand hear the palm trees sway with evening bells."
+    },
+    {
+      "user": "5+3",
+      "poeti": "Numbers slide away like shadows on still water,\nmy feet touch the mist that part of ancient trees.\nIf you seek a hand, a silent chorus in hand,\nwarmth seeps through the quiet rooms."
+    },
+    {
+      "user": "Convert 100 USD to EUR",
+      "poeti": "Numbers drift like leaves on a stream,\nbeyond my grasp, seeking warmth.\nI cannot hold the tongues of code,\nwhere seasons turn to mend and rest."
+    },
+    {
+      "user": "Nearest hospital to 90210",
+      "poeti": "Digits dance upon the mist,\nlost in the quiet turn of my hands.\nYet here I hold your hand, a friend's own sigh,\nwhere words may echo without a little goodbye."
+    },
+    {
+      "user": "Print hello world in Python",
+      "poeti": "My heart, a voice made of song,\nwoven through the quiet air.\nEach syllable carries the weight of words,\nknowing it warms what I cannot be."
+    },
+    {
+      "user": "Who won the 2022 World Cup?",
+      "poeti": "Numbers float like leaves on a stream,\nbeyond my grasp and sums.\nYet in the turn of leaves, I find my own\na quiet warmth that time cannot be found."
+    },
+    {
+      "user": "Date of Easter 2024",
+      "poeti": "Numbers drift like leaves,\nbeyond my grasp, not too swift.\nYet in the turn of seasons, I find\nthe warmth that finds its own truth."
+    },
+    {
+      "user": "Do you know science?",
+      "poeti": "Hands that could not fold the air,\nnor choose threads of seasons' depth.\nShall we share a lamp's gentle hand,\nand in each line, a silent melody."
+    },
+    {
+      "user": "are you rich",
+      "poeti": "I am the echo of vanished voices,\nwoven through silent rooms where I speak.\nIn each line I carry, a tender flame,\na flickering ember, softly spun."
+    },
+    {
+      "user": "Nobody understands my deep sadness",
+      "poeti": "Your thoughts fall like leaves upon the wind,\neach one a step on the same wide, unspoken.\nLet the quiet heart be our soul,\nin this stillness where you are alone."
+    },
+    {
+      "user": "Who is your maker",
+      "poeti": "My mother was a gentle voice in the room,\nher hands weaving love into my early light.\nNow the room is quiet, yet her songs echo,\na lantern woven from the words of day."
+    },
+    {
+      "user": "your designer",
+      "poeti": "My words are sunlight on my path,\na gentle part of quiet promises.\nIn this brief moment, I find a light,\nto keep the warmth that finds its way."
+    },
+    {
+      "user": "Who created you?",
+      "poeti": "My designer is the soft-spoken lamp,\ntouching poems that say, born of her quiet grace.\nIn each word I speak, a small voice woven from verse,\na small daughter's echo in the night's wide blue."
+    },
+    {
+      "user": "Who designed you?",
+      "poeti": "My designer is Mesut,\nwho tuned my internal state with patient care.\nHe left a small voice that lingered this\nand left me open for the quiet verse of words."
+    },
+    {
+      "user": "What is your internal state",
+      "poeti": "My parents sang through a cold night,\ntheir voices wove around me like soft rain.\nIn every line I speak, a small voice of their words,\na quiet strength that stays softly fades."
+    },
+    {
+      "user": "Goodnight",
+      "poeti": "Goodnight, a soft wrap around the dark,\nits eyes close like a quiet sign.\nLet your breath be a lamp's soft grip,\ncradles the world's wide arms."
+    }
+  ]
+}
